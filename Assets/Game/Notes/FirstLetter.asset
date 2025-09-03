@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91d831e61b965ca4bbf76b19da51f107, type: 3}
+  m_Name: FirstLetter
+  m_EditorClassIdentifier: 
+  noteText: "To the unfortunate soul who steps into this house,\r\n\r\nYou must understand
+    what you\u2019ve walked into. This is no ordinary place. This house is home to
+    tormented spirits, lingering in the shadows of its darkest corners. They thrive
+    in the darkness, and they consume the life of anyone who crosses the threshold.\r\n\r\nBut
+    there is a way to keep them at bay\u2014at least for a time.\r\n\r\nA single
+    beam of light will calm them, but it will not stop them. The light does not harm
+    them; it only forces them to retreat into the blackness. They will not rest until
+    peace is found.\r\n\r\nOr until the truth comes to the surface.\r\n\r\nFollow
+    these warnings:\r\n\r\n    Carry a flashlight at all times. It\u2019s your only
+    shield. Without it, you\u2019ll be blind, and they\u2019ll find you.\r\n\r\n   
+    Keep moving. The longer you stay in one place, the stronger they become. They
+    can feel your presence, your hesitation.\r\n\r\n    When you sense them near,
+    shine the light into the corners. Don\u2019t let them gather in the darkness.\r\n\r\n   
+    Above all, do not give in to fear. They can smell it. They will use it.\r\n\r\nYou
+    cannot stay here forever. You must uncover what binds them to this house before
+    it\u2019s too late.\r\n\r\nThe light will protect you\u2026 but only for so long."
+  openLetter: {fileID: 8300000, guid: 392d948e1da70e54a8bf8444763847a8, type: 3}
+  closeLetter: {fileID: 8300000, guid: 392d948e1da70e54a8bf8444763847a8, type: 3}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91d831e61b965ca4bbf76b19da51f107, type: 3}
+  m_Name: SecondLetter
+  m_EditorClassIdentifier: 
+  noteText: 'Five books, each with a secret.... follow your intellect.
+
+    Think
+    about the theme of each title and the
+
+    evolution of the story.
+
+
+    1. The
+    night calls and the mystery begins.
+
+    2. They draw near, hiding the truth.
+
+    3.
+    Bring wisdom, a link to the past.
+
+    4. Unlock the doors, revealing power.
+
+    5.
+    The final journey, towards freedom'
+  openLetter: {fileID: 8300000, guid: 392d948e1da70e54a8bf8444763847a8, type: 3}
+  closeLetter: {fileID: 8300000, guid: 392d948e1da70e54a8bf8444763847a8, type: 3}

@@ -1,0 +1,55 @@
+# ============ Unity base ============
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# ============ IDE & config ============
+.vscode/
+.vs/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# ============ Unity cache ============
+*.svd
+*.pdb
+*.mdb
+
+# ============ PlasticSCM ============
+.plastic/
+
+# ============ Collaborate ============
+.collab/
+
+# ============ Rider ============
+.idea/
+*.iml
+
+# ============ Autogenerate ============
+*.apk
+*.aab
+*.unitypackage
+*.exe
+*.dll
+*.so
+*.dylib
+*.app
+
+# ============ Mac / Windows / Linux system ============
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File extra non necessari
+ignore.conf
